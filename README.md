@@ -204,8 +204,8 @@ User inputs Subdivision, Year & Model ➔ `rainfall.py` parses IMD dataset ➔ I
 
 ### 1. Clone the Repository
 ```powershell
-git clone https://github.com/Varaxion/DSN3099.git
-cd DSN3099
+git clone https://github.com/Ashu-213/EPICS.git
+cd EPICS
 ```
 
 ### 2. Create and Activate a Virtual Environment
@@ -272,16 +272,12 @@ This repository originated as an academic project for **VIT Bhopal University** 
 
 | Name | Registration No. |
 | :--- | :---: |
-| [Chelsi Patel](https://github.com/Chelsi08) | `22BAI10005` |
-| [Aditya Nayak](https://github.com/adi152003) | `22BAI10424` |
-| [Rushabh Wagh](https://github.com/wrexrus) | `22BCE10364` |
-| [Kavya](https://github.com/varaxion) | `22BCE10385` |
-| [Tejas Pathak](https://github.com/tejas-0-5) | `22BCE10853` |
-| [Simarpreet Singh](https://github.com/Simarpreet-2607) | `22BCE10914` |
-| [Sneha Mishra](https://github.com/MISHSNEHA) | `22BCE10932` |
-| [Pooja](https://github.com/PrajapatPooja) | `22BCE10984` |
-| [Ruturaj Bhoite](https://github.com/Ranazaur) | `22BHI10027` |
-| [Archana Prasad Nair](https://github.com/Archana-P-Nair) | `22BSA10238` |
+| Ashutosh Shrivastava | `24BCE11476` |
+| Atharv Gupta | `24BAI10413` |
+| Tanisha Sharma | `24BAI10165` |
+| Anusha Singh Rajput | `24BAI10549` |
+| Ananya Sharma | `24BAI10039` |
+| Ashutosh Patidar | `24MIP10047` |
 
 > [!IMPORTANT]
 > **v1.0 Overhaul:** While the initial data gathering, research support, and legacy model iterations were developed collaboratively by **Team-EPICS348**, the complete system architectural overhaul, 1D-CNN model cache integration, dynamic dark-mode Matplotlib engine, responsive glassmorphic loaders, Flask app restructuring, repository documentation, and premium v1.0 CSS design system were engineered by Kavya.
